@@ -11,13 +11,12 @@ It is up to developers to prepare the host machine; it requires:
 
 * WorkDir:
 ```
-mkdir -p compulab-bootloader/build && cd compulab-bootloader
-export BUILD=$(pwd)/build
+mkdir -p compulab-bootloader && cd compulab-bootloader
 ```
 
 * Clone the source code:
 ```
-git clone --branch u-boot-compulab_v2023.04 https://github.com/compulab-yokneam/u-boot-compulab.git
+git clone --branch u-boot-compulab_v2023.04-imx8mp https://github.com/compulab-yokneam/u-boot-compulab.git
 cd u-boot-compulab
 ```
 
@@ -45,20 +44,20 @@ cd u-boot-compulab
 
 * Apply the default machine config with its dram config:
 ```
-make O=${BUILD} ${MACHINE}_defconfig ${DRAM_CONF}.config
+make O=build ${MACHINE}_defconfig ${DRAM_CONF}.config
 ```
 
 * Build flash.bin file:
 ```
-nice make -j`nproc` O=${BUILD} flash.bin
+nice make -j`nproc` O=build flash.bin
 ```
 
 * Create u-boot-initial-env file:
 ```
-make O=${BUILD} u-boot-initial-env
+make O=build u-boot-initial-env
 ```
 
 * Results
 ```
-ls -al ${BUILD}/{flash.bin,u-boot-initial-env}
+ls -al build/{flash.bin,u-boot-initial-env}
 ```
