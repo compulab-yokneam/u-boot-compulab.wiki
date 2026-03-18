@@ -4,8 +4,11 @@
 It is up to developers to prepare the host machine; it requires:
 
 * [Setup Cross Compiler](https://github.com/compulab-yokneam/u-boot-compulab/wiki/Cross-Compiler)
-* Install these packages: ``shareutils, swig``
-
+* Install these packages:
+```
+sudo apt-get update
+sudo apt-get install --yes swig python3-dev libssl-dev uuid-dev libgnutls28-dev
+```
 
 ## Setup U-Boot environment
 
