@@ -3,7 +3,7 @@
 ## Prerequisites
 It is up to developers to prepare the host machine; it requires:
 
-* [Setup Cross Compiler](https://github.com/compulab-yokneam/meta-bsp-imx8mp/blob/kirkstone/Documentation/toolchain.md#linaro-toolchain-how-to)
+* [Setup Cross Compiler](https://github.com/compulab-yokneam/u-boot-compulab/wiki/Cross-Compiler)
 * Install these packages: ``shareutils, swig``
 
 
